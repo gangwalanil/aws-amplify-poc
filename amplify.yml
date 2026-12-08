@@ -7,7 +7,7 @@ applications:
           commands:
             - npm ci --cache .npm --prefer-offline
             - export FRONTEND_ORIGIN="https://${AWS_BRANCH}.${AWS_APP_ID}.amplifyapp.com"
-            - npx ampx pipeline-deploy --branch $AWS_BRANCH --app-id $AWS_APP_ID
+            - npx ampx pipeline-deploy --branch $AWS_BRANCH --app-id $AWS_APP_ID --outputs-out-dir frontend
     frontend:
       phases:
         build:

@@ -45,7 +45,9 @@ development server uses this same origin.
 1. Push this `aws-amplify/` directory to a Git repository (or make it the
    repository root).
 2. In AWS Amplify Hosting, connect the repository and select the `frontend`
-   monorepo app root.
+   monorepo app root. In the Amplify app's environment variables, set
+   `AMPLIFY_MONOREPO_APP_ROOT` to `frontend`; it must match `appRoot` in
+   `amplify.yml` so Amplify runs the build from the frontend directory.
 3. Use a Node.js 22.15+ build runtime and an Amplify service role with the
    `AmplifyBackendDeployFullAccess` policy (or an equivalent reviewed policy).
    Amplify deploys the backend for the connected branch, generates
