@@ -1,3 +1,53 @@
 {
-  "version": "1.5"
+  "auth": {
+    "user_pool_id": "us-east-2_93wiKHEew",
+    "aws_region": "us-east-2",
+    "user_pool_client_id": "3pg6jticda2rd8s8u6l22c7olv",
+    "identity_pool_id": "us-east-2:436ce430-6bf2-48cc-b92f-a5ecf1ac6c49",
+    "mfa_methods": [],
+    "standard_required_attributes": [
+      "email"
+    ],
+    "username_attributes": [
+      "email"
+    ],
+    "user_verification_types": [
+      "email"
+    ],
+    "groups": [],
+    "mfa_configuration": "NONE",
+    "password_policy": {
+      "min_length": 8,
+      "require_lowercase": true,
+      "require_numbers": true,
+      "require_symbols": true,
+      "require_uppercase": true
+    },
+    "unauthenticated_identities_enabled": false
+  },
+  "storage": {
+    "aws_region": "us-east-2",
+    "bucket_name": "amplify-amplifyimagegalle-imagewellimagesbucket235-2ijouibnxdto",
+    "buckets": [
+      {
+        "name": "imagewellImages",
+        "bucket_name": "amplify-amplifyimagegalle-imagewellimagesbucket235-2ijouibnxdto",
+        "aws_region": "us-east-2",
+        "paths": {
+          "private/${cognito-identity.amazonaws.com:sub}/*": {
+            "entityidentity": [
+              "get",
+              "list",
+              "write",
+              "delete"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "version": "1.5",
+  "custom": {
+    "apiUrl": "https://d29nibc2ei.execute-api.us-east-2.amazonaws.com/"
+  }
 }
